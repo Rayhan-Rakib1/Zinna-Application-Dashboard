@@ -571,4 +571,6 @@ License and distribution terms should follow the project's ownership and organiz
   <strong>Zinnia BD Admin Dashboard</strong>
   <br/>
   Built to simplify and centralize e-commerce administration.
+  Email: admin@zinniabd.com
+  Pass: Admin@123456
 </p>
